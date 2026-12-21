@@ -1,0 +1,8 @@
+project_id   = "my-gcp-project-id"
+region       = "asia-south1"
+app_name     = "grantatlas"
+environment  = "prod"
+app_url      = "https://grants.example.org"
+web_image    = "asia-south1-docker.pkg.dev/my-gcp-project-id/grantatlas-prod/web:latest"
+worker_image = "asia-south1-docker.pkg.dev/my-gcp-project-id/grantatlas-prod/worker:latest"
+admin_emails = "admin@example.org"

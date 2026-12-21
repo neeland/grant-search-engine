@@ -1,0 +1,16 @@
+{
+  "name": "grant-search-engine",
+  "private": true,
+  "description": "Multi-region research grants search engine, REST API, MCP server, and Python ingestion worker",
+  "scripts": {
+    "dev": "npm --prefix apps/web run dev",
+    "build": "npm --prefix apps/web run build",
+    "typecheck": "npm --prefix apps/web run typecheck",
+    "lint": "npm --prefix apps/web run lint",
+    "test": "npm --prefix apps/web run test",
+    "db:migrate": "npm --prefix apps/web run db:migrate",
+    "db:seed": "npm --prefix apps/web run db:seed",
+    "stack:up": "docker compose -f infra/docker-compose.yml up -d postgres redis mailpit",
+    "stack:down": "docker compose -f infra/docker-compose.yml down"
+  }
+}
